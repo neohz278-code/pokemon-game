@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pokemon Game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="game-container">
+        <canvas id="gameCanvas" width="800" height="600"></canvas>
+        
+        <!-- UI Overlay for Encounter -->
+        <div id="encounter-ui" class="hidden">
+            <div class="encounter-box">
+                <h2>A wild <span id="pokemon-name">Pokemon</span> appeared!</h2>
+                <div id="pokemon-display">
+                    <!-- Pokemon sprite will be injected here -->
+                </div>
+                <div class="controls-hint">
+                    <p>Press <strong>Q</strong> to throw Pokeball!</p>
+                    <p>Press <strong>X</strong> to Focus (Boost Chance)!</p>
+                </div>
+                <p>Pokeballs: <span id="pokeball-count-encounter">5</span></p>
+                <div id="message-log"></div>
+            </div>
+        </div>
+
+        <!-- UI Overlay for Inventory -->
+        <div id="inventory-ui" class="hidden">
+            <div class="inventory-box">
+                <h2>Caught Pokemon</h2>
+                <div id="pokemon-list-container">
+                    <ul id="pokemon-list">
+                        <!-- List items will be injected here -->
+                    </ul>
+                </div>
+                <p class="close-hint">Press <strong>A</strong> to close</p>
+            </div>
+        </div>
+
+        <!-- HUD -->
+        <div id="hud">
+            <div class="hud-item">Pokeballs: <span id="pokeball-count-hud">5</span></div>
+            <div class="hud-item">Controls: Arrows (Move), A (Bag), Z (Save)</div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
